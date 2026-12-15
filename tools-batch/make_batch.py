@@ -15,8 +15,8 @@ ORDER = ['en', 'fr', 'de', 'es', 'it', 'pt', 'pl', 'ru']
 DATE = '2026-10-01'
 BOK = 'https://widgets.bokun.io/online-sales/8342c394-d728-44fe-a74b-664ee5a2f48b/experience/950179'
 BOKBTN = f'href="{BOK}" data-src="{BOK}?partialView=1"'
-HOTELS = 'https://www.booking.com/searchresults.html?ss=Colmar&amp;dest_id=-1421049&amp;dest_type=city&amp;aid=1437498'
-CARS = 'https://www.booking.com/cars/index.html?aid=1437498'
+HOTELS = 'https://www.booking.com/searchresults.html?ss=Colmar&amp;dest_id=-1421049&amp;dest_type=city&amp;aid=1437498&amp;label=colmartour'
+CARS = 'https://www.booking.com/cars/index.html?aid=1437498&label=colmartour'
 SNCF = 'https://www.sncf-connect.com/'
 # audio guide preview (same files as on the landing page; es/pt/ru use the English intro, as on the landing)
 PREVIEW = 'https://touringbee.com/wp-content/uploads/colmart1_{}_intro.mp3'
